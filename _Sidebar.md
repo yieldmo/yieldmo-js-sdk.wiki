@@ -6,5 +6,4 @@
  * [Infinite Scrolling page](Infinite-page)
  * [Single page apps](Single-page-apps)
 * Advanced
- * [DFP](YM-DFP)
  * [Advertisers](YM-Advertisers)
