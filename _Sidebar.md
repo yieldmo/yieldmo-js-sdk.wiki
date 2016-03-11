@@ -4,5 +4,6 @@
 * Ad Integration
  * [Simple page](Simple-page)
  * [Infinite Scrolling page](Infinite-page)
+ * [Single page apps](Single-page-apps)
 * Advanced
  * DFP
