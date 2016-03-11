@@ -18,3 +18,9 @@ In order to better support these infinite scroll environments, Yieldmo provides 
   (function(e,t){if(t._ym===void 0){t._ym="";var m=e.createElement("script");m.type="text/javascript",m.async=!0,m.src="//static.yieldmo.com/ym.min.js",(e.getElementsByTagName("head")[0]||e.getElementsByTagName("body")[0]).appendChild(m)}else t._ym instanceof String||void 0===t._ym.chkPls||t._ym.chkPls()})(document,window);
 </script>
 ```
+
+## Notes
+
+* The same data-id attribute may be used across different placements (containing different placement IDs of course) to unify them as the same pageview. The data-id attribute for the Yieldmo placement assists Yieldmo with tallying pageviews, and should be unique for each pageview that your site is generating. For instance, if you are inserting three placements per new content container loaded, all three placements must have the same data-id attribute in order to unify them as one view.
+* Unlike the plain vanilla implementation, this tag contains the class ym and ym_scroll. This is necessary for the infinite scroll feature to work properly.
+* The ID of the placement <div> container should still contain ym_ + your placement ID, and the data-id must be set to represent a pageview.
