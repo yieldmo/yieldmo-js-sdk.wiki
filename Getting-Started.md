@@ -10,5 +10,5 @@ This document details the process of integrating the Yieldmo SDK with your mobil
 Our SDK support several layouts in the mobile web sites. Since our formats are unique, we advise you look at implementation details for each layout styles.
 
 * [Typical Mobile web page](Simple-page)
-* [Infinite scrolling pages](Infinite-page)
+* [Infinitely Scrolling Pages](Infinitely-Scrolling-Page)
 * [Single page apps](Single-page-apps)
