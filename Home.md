@@ -1,7 +1,7 @@
 ## Yieldmo Javascript SDK
 
 * [Getting Started](Getting-Started)
-* [Integrating the Yieldmo SDK](Ad-Integration)
+* [Integrating the Yieldmo SDK](Simple-page)
 
 ## Supported Ad Formats
 
