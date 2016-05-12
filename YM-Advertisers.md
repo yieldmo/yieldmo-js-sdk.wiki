@@ -8,7 +8,7 @@ Yieldmo allows advertisers to track leads, intentions, and conversions. There ar
 
 ## Yieldmo IIFE:
 
-[Example Page. Please make sure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_conversion_iife.html)
+[Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_conversion_iife.html)
 
 If you'd like a simple solution to track a conversion as soon as your page loads (usually for a checkout or confirmation page), you may use our IIFE script.
 
