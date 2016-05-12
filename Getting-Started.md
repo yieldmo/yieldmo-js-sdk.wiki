@@ -2,8 +2,8 @@ This document details the process of integrating the Yieldmo SDK with your mobil
 
 ### Requirements
 
-* Work with our Operations and signup for an account
-* Yieldmo Placement ID or ID's (where you want Ads)
+* Work with our Operations and signup for a Publisher account
+* Get your Yieldmo Placement ID or ID's (where you Ads to show up), from our Operations team
 
 ### Layouts
 
