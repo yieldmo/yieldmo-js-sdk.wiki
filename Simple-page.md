@@ -12,7 +12,7 @@ The placement code is designed to request the remote SDK library only once, even
 <script type="text/javascript">
 (function(e,t){if(t._ym===void 0)
 {t._ym="";var m=e.createElement("script");m.type="text/javascript",
-m.async=!0,m.src="//static.yieldmo.com/ym.m3.js",
+m.async=!0,m.src="//static.yieldmo.com/ym.min.js",
 (e.getElementsByTagName("head")[0]||e.getElementsByTagName("body")[0]).appendChild(m)}
 else t._ym instanceof String||void 0===t._ym.chkPls||t._ym.chkPls()})(document,window);
 </script>
