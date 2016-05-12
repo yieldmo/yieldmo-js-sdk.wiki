@@ -3,7 +3,7 @@
 * [Getting Started](Getting-Started)
 * Ad Integration
  * [Simple page](Simple-page)
- * [Infinite Scrolling page](Infinite-page)
+ * [Infinitely Scrolling page](Infinite-page)
  * [Single page apps](Single-page-apps)
 * Advanced
  * [Advertisers](YM-Advertisers)
