@@ -14,6 +14,8 @@ Implementation on SPA sites is relatively straightforward. The steps are:
 window._ym.requestPageView(['ym_12345678901’, 'ym_987654321098’]);
 ```
 
+* [Example page](http://test.yieldmo.com/example_pages/publisher/infinite_scroll/request_pageview2.html)
+
 ## Notes
 
 * It is a best practice to leave the `window._ym` object unaltered, after it is loaded. Removing, deleting or modifying it in any way from the window object may result in unexpected behavior. Removing it will also break your ability to use the `requestPageView` API method.
