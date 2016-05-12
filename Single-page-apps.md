@@ -10,8 +10,8 @@ Implementation on SPA sites is relatively straightforward. The steps are:
 * Now that you've loaded in the JS SDK and have `div` containers (placements) on the page with ads, you may request as many more "pageviews" as desired by invoking the following public method in your javascript code:
 
 ```js
-// Where 'ym_12345678901' and 'ym_987654321098' are your placement IDs
-window._ym.requestPageView(['ym_12345678901’, 'ym_987654321098’]);
+// Where '12345678901' and '987654321098' are your placement IDs
+window._ym.requestPageView(['12345678901’, '987654321098’]);
 ```
 
 * [Example page](http://test.yieldmo.com/example_pages/publisher/infinite_scroll/request_pageview2.html)
