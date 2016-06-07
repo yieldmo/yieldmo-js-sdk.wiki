@@ -1,8 +1,6 @@
 # Integrating Yieldmo Ads
 
-If you have a login to [Yieldmo's Admin portal](https://admin.yieldmo.com) already set up, you may use Yieldmo's admin tool to generate the code on a per-placement, per-site basis. Alternatively, a representative from Yieldmo may personally deliver your code to you via e-mail.
-
-The placement code is designed to request the remote SDK library only once, even if there are multiple placements on the same page.
+The placement code is designed to request the remote SDK library only once, even if there are multiple placements on the same page. Please reach out Yieldmo representative to send you the code via email.
 
 ## Sample Placement Code
 
