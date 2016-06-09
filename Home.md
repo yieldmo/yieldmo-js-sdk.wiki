@@ -5,22 +5,4 @@
 
 ## Supported Ad Formats
 
-* Store
-* Domino
-* Postcard
-* Hyperscroller
-* Window
-* Pull
-* Feature
-* Wrapper
-* Ticker
-* Mainstage
-* Video
-* Carousel
-* Showroom
-* Stack
-* Catalog
-* Shadowbox
-* Map
-
-Click [here](https://adbuilder.yieldmo.com) to see these formats in action.
+Please visit our [Adbuilder](https://adbuilder.yieldmo.com) to see our formats with demo.
