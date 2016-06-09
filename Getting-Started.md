@@ -2,7 +2,7 @@ This document details the process of integrating the Yieldmo SDK with your mobil
 
 ### Requirements
 
-* Work with Yieldmo Operations and signup for a Publisher account
+* Work with Yieldmo Operations and sign up for a Publisher account
 * Get your Yieldmo Placement ID or ID's (where your Ads to show up), from our Operations team
 
 ### Layouts
@@ -10,5 +10,5 @@ This document details the process of integrating the Yieldmo SDK with your mobil
 Our SDK support several layouts in the mobile web sites. Since our formats are unique, we advise you look at implementation details for each layout styles.
 
 * [Typical Mobile web page](Simple-page)
-* [Infinite Scrolling Pages](Infinitely-Scrolling-Page)
+* [Infinite Scroll Pages](Infinitely-Scrolling-Page)
 * [Single page apps](Single-page-apps)
