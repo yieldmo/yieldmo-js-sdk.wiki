@@ -5,5 +5,3 @@
  * [Simple page](Simple-page)
  * [Infinite Scroll page](Infinite-Scroll-Page)
  * [Single page apps](Single-page-apps)
-* Advanced
- * [Advertisers](YM-Advertisers)
