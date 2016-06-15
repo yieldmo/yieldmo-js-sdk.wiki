@@ -25,4 +25,4 @@ else t._ym instanceof String||void 0===t._ym.chkPls||t._ym.chkPls()})(document,w
 
 ## Next Steps
 
-After implementation, please sync up with your operations contact at Yieldmo so they finalize the QA and launch process.
+After implementation, please sync up with your operations contact at Yieldmo so they may finalize the QA and launch process.
