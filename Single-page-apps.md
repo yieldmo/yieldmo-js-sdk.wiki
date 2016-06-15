@@ -20,3 +20,7 @@ window._ym.requestPageView(['12345678901’, '987654321098’]);
 
 * It is a best practice to leave the `window._ym` object unaltered, after it is loaded. Removing, deleting or modifying it in any way from the window object may result in unexpected behavior. Removing it will also break your ability to use the `requestPageView` API method.
 * Be mindful of calling this public method as doing so generates a brand new pageview each and every time. To ensure that this is working, please look for network requests going out to the `ads.yieldmo.com` endpoint.
+
+## Next Steps
+
+After implementation, please sync up with your operations contact at Yieldmo so they may finalize the QA and launch process.
