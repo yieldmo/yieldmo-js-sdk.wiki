@@ -22,3 +22,7 @@ else t._ym instanceof String||void 0===t._ym.chkPls||t._ym.chkPls()})(document,w
 
 * An engineer will need to add the code into the DOM container that we're expected to appear in. In the spirit of maintaining W3C standards and not creating duplicate elements with the same id attribute, this unique placement is to not be repeated on the same page. Doing so will result in the second duplicated placement never displaying an ad.
 * Yieldmo ad placements are meant to be used once per hard page refresh.
+
+## Next Steps
+
+After implementation, please sync up with your operations contact at Yieldmo so they finalize the QA and launch process.
