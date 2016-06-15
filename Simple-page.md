@@ -5,7 +5,6 @@ The placement code is designed to request the remote SDK library only once, even
 ## Sample Placement Code
 
 ```html
-<!-- The value of the id attribute should be your placement ID, provided to you by our operations team or fetched from the admin portal -->
 <div id="ym_1234567890" class="ym"></div>
 <script type="text/javascript">
 (function(e,t){if(t._ym===void 0)
