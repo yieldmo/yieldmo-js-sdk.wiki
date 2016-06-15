@@ -29,3 +29,7 @@ In order to better support these infinite scroll environments, Yieldmo provides 
 * Unlike the plain vanilla implementation, this tag contains the class `ym` and `ym_scroll`. This is necessary for the infinite scroll feature to work properly
 * The ID of the placement `<div>` container should still contain `ym_` + your placement ID, and the `data-id` must be set to represent a pageview
 * You may re-use placement IDs across different "pageviews" - the `data-id` attribute ensures that these DOM nodes end up having unique `id` attributes in compliance with W3C standards
+
+## Next Steps
+
+After implementation, please sync up with your operations contact at Yieldmo so they may finalize the QA and launch process.
