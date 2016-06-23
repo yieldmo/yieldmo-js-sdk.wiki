@@ -11,7 +11,7 @@ Implementation on SPA sites is relatively straightforward. The steps are:
 
 ```js
 // Where '12345678901' and '987654321098' are your placement IDs
-window._ym.requestPageView(['12345678901’, '987654321098’]);
+window._ym.requestPageView(['12345678901', '987654321098']);
 ```
 
 * [Example page](http://test.yieldmo.com/example_pages/publisher/infinite_scroll/request_pageview2.html)
