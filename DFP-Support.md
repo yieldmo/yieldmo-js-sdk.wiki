@@ -13,9 +13,7 @@ For more information or assistance pertaining to DFP, please contact our publish
 
 _Yieldmo currently does not support DFP refresh or DFP click macros but we're working on it. Contact your account manager at Yieldmo for updates on the status of those features._
 
----
 
-
-**Licensed Formats in DFP**
+## Licensed Formats in DFP
 
 Our publisher operations team will deliver the correct publisher tags to drop into your DFP creative. Kindly get in touch with your account manager at Yieldmo.
