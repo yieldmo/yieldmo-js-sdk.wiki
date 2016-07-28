@@ -1,4 +1,4 @@
-**Yieldmo also supports ad serving via DFP (Double-click for Publishers)**  
+**Yieldmo supports ad serving via DFP (Double-click for Publishers)**  
 
 Yieldmo ad units will be served inside a DFP iFrame.
 
