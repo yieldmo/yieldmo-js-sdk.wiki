@@ -2,7 +2,7 @@
 
 Yieldmo ad units will be served inside a DFP iFrame.
 
-In order to allow full functionality of Yieldmo's interactive formats, **please ensure that SafeFrame is turned OFF**.    
+In order to allow full functionality of Yieldmo's interactive formats, **please ensure that SafeFrame is turned OFF and adhesion units are not being used**.
 
 SafeFrame mode is currently not supported by Yieldmo, as our SDK needs full access to the parent publisher page.  
 
