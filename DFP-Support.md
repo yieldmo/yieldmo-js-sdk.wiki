@@ -1,6 +1,5 @@
 **Yieldmo also supports ad serving via DFP (Double-click for Publishers)**  
 
-
 Yieldmo ad units will be served inside a DFP iFrame.
 
 In order to allow full functionality of Yieldmo's interactive formats, **please ensure that SafeFrame is turned OFF**.    
@@ -8,6 +7,22 @@ In order to allow full functionality of Yieldmo's interactive formats, **please 
 SafeFrame mode is currently not supported by Yieldmo, as our SDK needs full access to the parent publisher page.  
 
 The placement tag that goes in the DFP creative will look the same as as a [sample placement code](Simple-page#sample-placement-code).
+
+## Setting up 
+
+1. Publisher to create and implement a DFP ad unit on the site if one is not already created and available for Yieldmo.
+
+2. Publisher to create 1 line item order exclusively for the Yieldmo ad network -
+
+   -  This can be set up as 100% Sponsorship or Network for dedicated backfill - please reach out to your account representative for this. 
+
+   -  Target it to the appropriate ad unit.
+
+3. For each order, implement our "placement tag" into the order creative field
+
+## Sizing 
+
+Yieldmo ads are fully responsive and don't need any specific sizing information to be fully functional. Please ensure that SafeFrame is off. If you would like to restrict ad sizes, please reach out to your Yieldmo representative. 
 
 For more information or assistance pertaining to DFP, please contact our publisher operations team.  
 
