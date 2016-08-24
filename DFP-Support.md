@@ -32,7 +32,7 @@ _Yieldmo currently does not support DFP refresh, but we're working on it. Contac
 
 ## Click Macro (new)
 
-Yieldmo tags now support DFP Click Macros. To pass through the DFP click macro to our placement, add the `data-dfp-macro` attribute to your placement tag, such that your final placement tag might look something like this:
+Yieldmo tags now support DFP Click Macros. To pass the DFP click macro to the Yieldmo placement, add the `data-dfp-macro` attribute to the placement tag, such that the final placement tag might look something like this:
 
 ```html
 <div id="ym_1234567890" class="ym" data-dfp-macro="%%CLICK_URL_UNESC%%"></div>
