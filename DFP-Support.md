@@ -28,8 +28,23 @@ If you would like to restrict ad sizes, please reach out to your Yieldmo represe
 
 For more information or assistance pertaining to DFP, please contact our publisher operations team.  
 
-_Yieldmo currently does not support DFP refresh or DFP click macros but we're working on it. Contact your account manager at Yieldmo for updates on the status of those features._
+_Yieldmo currently does not support DFP refresh, but we're working on it. Contact your account manager at Yieldmo for updates on the status of that feature._
 
+## Click Macro (new)
+
+Yieldmo tags now support DFP Click Macros. To pass through the DFP click macro to our placement, add the `data-dfp-macro` attribute to your placement tag, such that your final placement tag might look something like this:
+
+```html
+<div id="ym_1234567890" class="ym" data-dfp-macro="%%CLICK_URL_UNESC%%"></div>
+<script type="text/javascript">
+(function(e,t){if(t._ym===void 0)
+{t._ym="";var m=e.createElement("script");m.type="text/javascript",
+m.async=!0,m.src="//static.yieldmo.com/ym.min.js",
+(e.getElementsByTagName("head")[0]||e.getElementsByTagName("body")[0]).appendChild(m)}
+else t._ym instanceof String||void 0===t._ym.chkPls||t._ym.chkPls()})(document,window);
+</script>
+
+```
 
 ## Licensed Formats in DFP
 
