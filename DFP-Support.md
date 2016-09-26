@@ -28,7 +28,7 @@ If you would like to restrict ad sizes, please reach out to your Yieldmo represe
 
 For more information or assistance pertaining to DFP, please contact our publisher operations team.  
 
-_Yieldmo currently does not support DFP refresh, but we're working on it. Contact your account manager at Yieldmo for updates on the status of that feature._
+_Yieldmo supports DFP refresh automatically, no further setup required on your end._
 
 ## Click Macro (new)
 
