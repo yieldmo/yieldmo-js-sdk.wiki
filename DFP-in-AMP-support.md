@@ -47,24 +47,24 @@ For more information on how AMP supports DFP ads, see the Amp documentation page
 
 1. First set up one of our placements in DFP. See documentation [here](https://github.com/yieldmo/yieldmo-js-sdk/wiki/DFP-support). This involves pasting our regular Yieldmo code-on-page tags in the Creative window under **‘Settings’ > ‘Codesnippet.’**
 
-[[img/creative.png]]
+ [[img/creative.png]]
 
 2. Once the Yieldmo placement is properly set up in DFP, go to the Ad Unit page. It will look something like this:
 
-[[img/adunits.png]]
+ [[img/adunits.png]]
 
 3. Click on the Generate Tags button.
 4. Select ‘mobile applications,’ then click ‘continue.’
 
-[[img/1.png]]
+ [[img/1.png]]
 
 5. In ‘select tag options’ click ‘continue.’
 
-[[img/2.png]]
+ [[img/2.png]]
 
 6. The ‘tag results’ step will show your Ad Unit ID. 
 
-[[img/3.png]]
+ [[img/3.png]]
 
 The Ad Unit ID is what the publisher will paste in the ```data-slot``` part of the AMP tag like so:
 
