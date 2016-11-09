@@ -33,7 +33,7 @@ Here is how each parameter in a DFP tag is different:
 * The width and height on the tag must match exactly the width and height of the ad, as configured in DFP. 
 * The ```type``` parameter must be ```‘doubleclick’```
 * There is no data-ymid parameter, instead we must include a ```data-slot``` parameter
-* The ```data-slot``` parameter must include the DFP Ad Unit ID, which in this example is represented as ```‘/5555555/Ad_Name’```. For information on how to obtain the Ad Unit ID, see below. This is the only thing that will vary for each publisher, and each publisher will need to do this themselves. 
+* The ```data-slot``` parameter must include the DFP Ad Unit ID, for example ```‘/5555555/Ad_Name’```. For information on how to obtain the Ad Unit ID, see below. This is the only thing that will vary for each publisher, and each publisher will need to do this themselves. 
 * The ```json``` parameter must have the value ```‘{“useSameDomainRenderingUntilDeprecated”:1}’```
 
 
@@ -67,7 +67,7 @@ For more information on how AMP supports DFP ads, see the AMP documentation page
 
 The Ad Unit ID is what the publisher will paste in the ```data-slot``` part of the AMP tag like so:
 
-```
+```html
 <amp-ad width=300 height=250
 	type=”doubleclick”
 	data-slot=”<publisher’s Ad Unit ID here>” 
