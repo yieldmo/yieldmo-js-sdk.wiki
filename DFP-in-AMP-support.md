@@ -1,4 +1,3 @@
-#DFP in AMP Support
 
 Yieldmo supports serving on AMP through DFP with a few things to note:
 
