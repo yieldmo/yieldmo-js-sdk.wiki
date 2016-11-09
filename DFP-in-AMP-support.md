@@ -1,0 +1,98 @@
+#DFP in AMP Support
+
+Yieldmo supports serving on AMP through DFP with a few things to note:
+
+
+1. Only formats compatible with AMP are allowed. Speak with your Yieldmo representative for more information.
+
+
+2. Multi-sized ads work on DFP in AMP with the usual limitations individually imposed by the AMP environment and the DFP environment.
+
+
+3. There is a difference between serving Yieldmo on AMP, and serving Yieldmo on AMP through DFP. In the latter case, it is DFP doing the work of serving on the AMP page and hence publishers need to use a DFP tag. 
+
+
+--------------------------------
+###Changes to the tag:
+
+
+The tag that publishers will have to use is similar to our regular Amp tags but not exactly the same.
+
+
+Our regular Yieldmo AMP tag looks like this:
+
+
+
+
+
+The  DFP-in-AMP tag looks like this :
+
+
+
+
+
+Here is how each parameter in a DFP tag is different:
+
+
+* The width and height on the tag must match exactly the width and height of the ad as set up in DFP. 
+* The ```type``` parameter must be ```‘doubleclick’```
+* There is no data-ymid parameter, instead we must include a ```data-slot``` parameter
+* The ```data-slot``` parameter must include the DFP Ad Unit ID, which in this example is represented as ```‘/5555555/Ad_Name’```. For information on how to obtain the Ad Unit ID, see below. This is the only thing that will vary for each publisher, and each publisher will need to do this themselves. 
+* The ```json``` parameter must have the value ```‘{“useSameDomainRenderingUntilDeprecated”:1}’```
+
+
+For more information on how AMP supports DFP ads, see the Amp documentation page [here](https://github.com/ampproject/amphtml/blob/master/ads/google/doubleclick.md).
+
+
+
+------------------------------------
+###How to get the Ad Unit ID for Yieldmo DFP ads: 
+
+
+1. First set up one of our placements in DFP. See documentation [here](https://github.com/yieldmo/yieldmo-js-sdk/wiki/DFP-support). This involves pasting our regular Yieldmo code-on-page tags in the Creative window under **‘Settings’ > ‘Codesnippet.’**
+
+
+
+
+
+1. Once the Yieldmo placement is properly set up in DFP, go to the Ad Unit page. It will look something like this:
+
+1. Click on the Generate Tags button.
+1. Select ‘mobile applications,’ then click ‘continue.’
+
+
+
+
+
+1. In ‘select tag options’ click ‘continue.’
+
+
+
+
+
+1. The ‘tag results’ step will show your Ad Unit ID. 
+
+
+
+
+
+
+
+The Ad Unit ID is what the publisher will paste in the ```data-slot``` part of the AMP tag like so:
+
+```
+<amp-ad width=300 height=250
+	type=”doubleclick”
+	data-slot=”<publisher’s Ad Unit ID here>” 
+	json= ‘{“useSameDomainRenderingUntilDeprecated”’:1}’>
+</amp-ad>
+```
+
+This is the tag that will go on the publisher's page.
+
+
+
+
+
+
+
