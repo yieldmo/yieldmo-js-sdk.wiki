@@ -15,4 +15,9 @@ To display Yieldmo ads on your website, just like [using a tag on a regular page
 
 We also support DFP-in-AMP - instructions can be found here - https://github.com/yieldmo/yieldmo-js-sdk/wiki/DFP-in-AMP-support
 
+Two key aspects define this as a Yieldmo tag.
+
+1. The `type=yieldmo` attribute tells the AMP runtime to serve Yieldmo ads here
+1. The 'data-ymid=<placement ID>` gives Yieldmo the correct placement ID to serve
+
 Our publisher operations team will deliver the correct placement ID to drop into your tag. Kindly get in touch with your account manager at Yieldmo.
