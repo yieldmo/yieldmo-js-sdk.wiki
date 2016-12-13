@@ -2,7 +2,7 @@ Yieldmo is fully compatible with AMP !
 
 To learn more about the AMP project - https://www.ampproject.org/learn/about-amp/
 
-To display Yieldmo ads on your website, just like using a tag on regular pages, we have an AMP tag that looks like this - 
+To display Yieldmo ads on your website, just like [using a tag on a regular page](https://github.com/yieldmo/yieldmo-js-sdk/wiki/Simple-page), we have an AMP tag that looks like this - 
 
 ```html
 <div class="ad-container">
