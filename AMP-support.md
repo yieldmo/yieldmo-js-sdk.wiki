@@ -1,0 +1,18 @@
+Yieldmo is fully compatible with AMP ! 
+
+To learn more about the AMP project - https://www.ampproject.org/learn/about-amp/
+
+To display Yieldmo ads on your website, just like using a tag on regular pages, we have an AMP tag that looks like this - 
+
+```html
+<div class="ad-container">
+            <amp-ad width=300 height=200
+                type="yieldmo"
+                data-ymid="Your placement ID here">
+            </amp-ad>
+</div>
+```
+
+We also support DFP-in-AMP - instructions can be found here - https://github.com/yieldmo/yieldmo-js-sdk/wiki/DFP-in-AMP-support
+
+Our publisher operations team will deliver the correct placement ID to drop into your tag. Kindly get in touch with your account manager at Yieldmo.
