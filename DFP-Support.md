@@ -30,7 +30,7 @@ For more information or assistance pertaining to DFP, please contact our publish
 
 _Yieldmo supports DFP refresh automatically, no further setup required on your end._
 
-## Click Macro (new)
+## Click Macros
 
 Yieldmo tags now support DFP Click Macros. To pass the DFP click macro to the Yieldmo placement, add the `data-dfp-macro` attribute to the placement tag, such that the final placement tag might look something like this:
 
