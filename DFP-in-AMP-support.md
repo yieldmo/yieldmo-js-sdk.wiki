@@ -1,4 +1,3 @@
-
 Yieldmo supports serving on AMP through DFP with a few things to note:
 
 
@@ -12,7 +11,7 @@ Yieldmo supports serving on AMP through DFP with a few things to note:
 
 
 --------------------------------
-###Changes to the tag:
+### Changes to the tag:
 
 
 The tag that publishers will have to use is similar to our regular AMP tags but not exactly the same.
@@ -41,7 +40,7 @@ For more information on how AMP supports DFP ads, see the AMP documentation page
 
 
 ------------------------------------
-###How to get the Ad Unit ID for Yieldmo DFP ads: 
+### How to get the Ad Unit ID for Yieldmo DFP ads: 
 
 
 1. First set up one of our placements in DFP. See documentation [here](https://github.com/yieldmo/yieldmo-js-sdk/wiki/DFP-support).  Paste our regular Yieldmo code-on-page tags in the Creative window under **‘Settings’ > ‘Codesnippet.’**
