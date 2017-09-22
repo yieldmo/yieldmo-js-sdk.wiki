@@ -1,6 +1,6 @@
 **Yieldmo supports ad serving via DFP (Double-click for Publishers)**  
 
-Yieldmo ad units will be served inside a DFP iFrame.
+Yieldmo ad units will be served inside a DFP iFrame. They will work on both iOS and Android through the native DFP mobile SDK.
 
 In order to allow full functionality of Yieldmo's interactive formats, **please ensure that SafeFrame is turned OFF and adhesion units are not being used**.
 
