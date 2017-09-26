@@ -20,6 +20,9 @@ The placement tag that goes in the DFP creative will look the same as a [sample 
 
 3. For each order, implement our "placement tag" into the order creative field
 
+### Compatibility
+You can use the same tags on any MRAID 2.0 compliant native SDK to serve our ads on native apps.
+
 ## Sizing 
 
 Yieldmo ads are fully responsive and don't need any specific sizing information to be fully functional. Please ensure that SafeFrame is off and adhesion units are not being used. In the event that you have to specify a size for targeting purposes, any size entry would work, as our units will resize. The most common sizes used by publishers are `300x250` and `300x50`.
