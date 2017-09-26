@@ -6,7 +6,7 @@ In order to allow full functionality of Yieldmo's interactive formats, **please 
 
 SafeFrame mode is currently not supported by Yieldmo, as our SDK needs full access to the parent publisher page.  
 
-The placement tag that goes in the DFP creative will look the same as as a [sample placement code](Simple-page#sample-placement-code).
+The placement tag that goes in the DFP creative will look the same as a [sample placement code](Simple-page#sample-placement-code).
 
 ## Setting up 
 
