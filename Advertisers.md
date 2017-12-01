@@ -26,7 +26,7 @@ Please consult your account manager to get a copy of the conversion tag. Here is
   /* DO NOT MODIFY CODE ABOVE */
   
   /**
-   * Please refer to https://github.com/yieldmo/yieldmo-js-sdk/wiki/_new for documentation.
+   * Please refer to https://github.com/yieldmo/yieldmo-js-sdk/wiki/Advertisers for documentation.
    */
   window['_ymq'].push(['lead', '9876987698769876', {
     'price': '100.00',
