@@ -28,7 +28,9 @@ Please consult your account manager to get a copy of the conversion tag. Here is
   /**
    * Please refer to https://github.com/yieldmo/yieldmo-js-sdk/wiki/Advertisers for documentation.
    */
-  window['_ymq'].push(['lead', '9876987698769876', {
+
+  /* Do not copy paste this code. Please get your code from your Yieldmo Account Manager. */
+  window['_ymq'].push(['lead', '<your advertiser ID>', {
     'price': '100.00',
     'currency': 'USD',
     'color': 'red',
