@@ -1,5 +1,3 @@
-## Click Tracker Macros
-
 Yieldmo tags support Click Tracker Macros. To pass a click macro to the Yieldmo placement, add the `data-click-tracker` attribute to the placement tag, such that the final placement tag might look something like this:
 
 ```html
