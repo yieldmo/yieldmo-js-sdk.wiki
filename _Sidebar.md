@@ -6,7 +6,7 @@
    * [Infinite Scroll page](Infinite-Scroll-Page)
    * [Single page apps](Single-page-apps)
    * [DFP support](DFP-support)
-   * [Click Tracker support](Click-Tracker-support)
+   * [Click Tracker Macros](Click-Tracker-Macros)
    * [AMP support](AMP-support)
    * [DFP in AMP support](DFP-in-AMP-support)
    * [Integrating with DFP and MRAID](Integrating-with-DFP-and-MRAID)
