@@ -35,10 +35,10 @@ _Yieldmo supports DFP refresh automatically, no further setup required on your e
 
 ## Click Macros
 
-Yieldmo tags now support DFP Click Macros. To pass the DFP click macro to the Yieldmo placement, add the `data-dfp-macro` attribute to the placement tag, such that the final placement tag might look something like this:
+Yieldmo tags support Click Macros. To pass a click macro to the Yieldmo placement, add the `data-click-tracker` attribute to the placement tag, such that the final placement tag might look something like this:
 
 ```html
-<div id="ym_1234567890" class="ym" data-dfp-macro="%%CLICK_URL_UNESC%%"></div>
+<div id="ym_1234567890" class="ym" data-click-tracker="%%CLICK_URL_UNESC%%"></div>
 <script type="text/javascript">
 (function(e,t){if(t._ym===void 0)
 {t._ym="";var m=e.createElement("script");m.type="text/javascript",
