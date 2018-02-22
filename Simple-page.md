@@ -1,6 +1,6 @@
 # Integrating Yieldmo Ads
 
-The placement code is designed to request the remote SDK library only once, even if there are multiple placements on the same page. Please reach out Yieldmo representative to send you the code via email.
+The placement code is designed to request the remote SDK library only once, even if there are multiple placements on the same page. Please reach out to a Yieldmo representative to send you the code via email.
 
 ## Sample Placement Code
 
