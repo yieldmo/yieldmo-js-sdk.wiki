@@ -70,7 +70,7 @@ The Ad Unit ID is what the publisher will paste in the ```data-slot``` part of t
 <amp-ad width=300 height=250
 	type=”doubleclick”
 	data-slot=”<publisher’s Ad Unit ID here>” 
-	json= ‘{“useSameDomainRenderingUntilDeprecated”’:1}’>
+	json=‘{“useSameDomainRenderingUntilDeprecated”’:1}’>
 </amp-ad>
 ```
 
