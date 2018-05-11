@@ -110,49 +110,7 @@ Just like the IIFE push method (Method 1), the parameters follow the same conven
 
 > Please Note: The `window.___ym` object has three underscores. You would need need to access this object any time you you would like to interact with the Yieldmo Advertiser API.
 
-<a name="method-3-advertiser"></a>
-## Method 3 - Postback URL
 
-Alternatively, you may implement the conversion tracking by directly calling Yieldmo’s Postback URL, either using the secure or insecure URLs below:
-
-Plain HTTP:
-````
-http://tkr.yieldmo.com/t_adt/adt?click_id={click_id}&conversion_type=lead
-````
-
-Secure HTTPS:
-````
-https://tkr.yieldmo.com/t_adt/adt?click_id={click_id}&conversion_type=lead
-````
-
-The only required field is the `click_id`, which should be populated with the `click_id` that generated the conversion. Optionally, you may pass the conversion type parameter, which can be anything you choose (e.g., lead, sign-up, purchase, etc.). If the conversion type is not provided, Yieldmo will default to categorizing the conversion as an install.
-
-Here is the full list of parameters accepted using the Yieldmo Postback URL:
-
-| Parameter   |     Description     |
-|:----------:|:-------------:|
-|click_id (required)|A unique string for each click delivered.|
-|conversion_type|Label for conversion generated (e.g., lead, signup, purchase).|
-|sale_amount|Revenue generated from the conversion in decimals (e.g., 10, 20.00).|
-|currency|The currency used by the user. (e.g., USD, CAN, EUR, etc.)|
-|device_id|For iOS, an alphanumeric string unique to each device based on various hardware details. For Android, the unique device ID - the IMEI for GSM and the MEID or ESN for CDMA phones.|
-|android_id|A 64-bit number (as a hex string) that is randomly generated on the device's first boot and should remain constant for the lifetime of the device.|
-|mac_address|The MAC address of the phone’s wifi adapter formatted as upper case with colons.|
-|odin|The ODIN of the device which is the the MAC address of the phone's wifi adapter in a binary array and then hashed with SHA1 algorithm.|
-|open_udid|The OpenUDID of the device.|
-|ios_ifa|Apple’s advertiser identifier with iOS 6+. The ASIdentifierManager class in iOS provides apps with access to an identifier that can be used only for serving advertisements.|
-|ios_ad_tracking|If the ios_ifa parameter is going to be used, then ios_ad_tracking parameter must be specified to indicate whether the user has limited ads; 0 being limited.|
-|ios_ad_tracking_disabled|Opposite of the above with 1 being ad tracking disabled.|
-|device_brand|OS for user's device (phone) such as "Apple" or "Samsung".|
-|device_model|Model for the user's device (phone) recorded on conversion such as "Droid Pro".|
-|device_carrier|Carrier (service provider) for the device such as "Verizon Wireless".|
-|package_name|For Android, name of the package such as "com.zynga.words". For iOS, the bundle ID value such as “app.facebook.com”.|
-|conversion_timestamp|Time of conversion formatted as UNIX timestamp.|
-
-#### The `click_id` parameter
-When the advertiser SDK is implemented on a page, regardless of the method of usage, the script will look for `click_id` from the current URL and if it is found, it will send that `click_id` back to Yieldmo, along with the other conversion metadata mentioned above. If no `click_id` is found in the conversion page URL, the Yieldmo backend system will attempt to match the conversion in a series of other ways based on other captured metadata from the user at the time of the conversion.
-
-Having said that, if you have a multi-page e-commerce solution, the preferred implementation is to carry the `click_id` through the entire customer experience so that Yieldmo is able to grab the `click_id` at the time of conversion (typically at the checkout page or something similar).
 
 <a name="retargeting"></a>
 #### Using Conversion Data for Retargeting/Remarketing
