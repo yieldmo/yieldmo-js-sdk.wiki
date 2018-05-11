@@ -4,7 +4,6 @@ Yieldmo allows advertisers to track leads, intentions, and conversions. There ar
 
 * **Yieldmo IIFE(Immediately-Invoked Function Expression) Script** (Basic Solution): you can fire off a conversion tracking call by simply dropping your Yieldmo IIFE JavaScript tag into the head of the page. As soon as it is parsed by the browser, it will make a conversion call to Yieldmo's tracker.
 * [Yieldmo SDK "track" method](http://gitlab.aws.in.yieldmo.com/yieldmo/js-sdk-docs#method-2-advertiser) (Advanced Solution): load the Yieldmo Advertiser SDK into your site and invoke the public track tracking method at any given time. This is a great solution if you need to do some logic before tracking a conversion, or if your site is a single-page application (SPA).
-* [Yieldmo PostBack URL](http://gitlab.aws.in.yieldmo.com/yieldmo/js-sdk-docs#method-3-advertiser): you can implement the conversion tracking by using Yieldmo’s PostBack URL directly, with JavaScript, HTTP request,  tag, etc.
 
 ## Yieldmo IIFE:
 
