@@ -9,8 +9,6 @@
    * [AMP support](AMP-support)
    * [DFP in AMP support](DFP-in-AMP-support)
    * [Integrating with DFP and MRAID](Integrating-with-DFP-and-MRAID)
-* [Getting Started](Getting-Started)
-* [Integrating the Yieldmo SDK](Simple-page)
 
 # For Advertisers
 
