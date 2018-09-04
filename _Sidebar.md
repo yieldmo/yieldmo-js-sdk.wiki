@@ -11,4 +11,4 @@
    * [DFP in AMP support](DFP-in-AMP-support)
    * [Integrating with DFP and MRAID](Integrating-with-DFP-and-MRAID)
 * [Advertisers](Advertisers)
-   * [YM-Advertisers](YM-Advertisers)
+   * [Yieldmo Advertiser SDK](Yieldmo-Advertiser-SDK)
