@@ -1,7 +1,6 @@
 # JS SDK
 ## [Home](Home)
 ### [Publishers](Publishers-Home)
-### [Advertisers](Advertisers-Home)
 * [Getting Started](Getting-Started)
    * Ad Integration
       * [Simple page](Simple-page)
@@ -12,5 +11,6 @@
       * [AMP support](AMP-support)
       * [DFP in AMP support](DFP-in-AMP-support)
       * [Integrating with DFP and MRAID](Integrating-with-DFP-and-MRAID)
+### [Advertisers](Advertisers-Home)
 * Advertisers
    * [Yieldmo Advertiser SDK](Yieldmo-Advertiser-SDK)
