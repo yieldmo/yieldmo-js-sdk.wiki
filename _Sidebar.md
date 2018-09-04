@@ -1,7 +1,6 @@
 # JS SDK
 ## [Home](Home)
 ### [Publishers](Publishers))
-   * Ad Integration
    * [Simple page](Simple-page)
    * [Infinite Scroll page](Infinite-Scroll-Page)
    * [Single page apps](Single-page-apps)
