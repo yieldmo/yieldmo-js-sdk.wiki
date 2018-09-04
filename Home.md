@@ -1,6 +1,4 @@
-## Yieldmo Javascript SDK
-
-# For Publishers
+# Yieldmo Javascript SDK
 ## [Publishers](Publishers)
    * [Simple page](Simple-page)
    * [Infinite Scroll page](Infinite-Scroll-Page)
@@ -11,7 +9,6 @@
    * [DFP in AMP support](DFP-in-AMP-support)
    * [Integrating with DFP and MRAID](Integrating-with-DFP-and-MRAID)
 
-# For Advertisers
 ## [Advertisers](Advertisers)
    * [Yieldmo Advertiser SDK](Yieldmo-Advertiser-SDK)
 
