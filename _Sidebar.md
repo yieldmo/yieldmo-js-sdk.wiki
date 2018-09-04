@@ -1,5 +1,7 @@
 ## JS SDK
 * [Home](Home)
+* [Publishers](Publishers-Home)
+* [Advertisers](Advertisers-Home)
 * [Getting Started](Getting-Started)
    * Ad Integration
       * [Simple page](Simple-page)
