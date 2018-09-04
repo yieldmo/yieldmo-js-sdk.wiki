@@ -7,11 +7,10 @@ Yieldmo allows advertisers to track leads, intentions, and conversions. In order
 
 
 ## Getting Your Advertiser Id:
-Get in touch with our Operations team
+If you do not currently have access to your advertiser id, please contact out Operations team for more information.
 
 ## Using Conversion Data for Retargeting/Remarketing
 If you have retargeting turned on, and you would like to use the conversion call to mark or retarget users across the Yieldmo network, prefix all properties passed into the **third array item discussed below** with `ym-`. This will tell Yieldmo that you intend on having us retarget that user with that particular product you've sent back to us.
-
 
 | Name   |     Description     |    Example   |   Required/Optional   |
 |----------|:-------------:|:--------------:|:------------:|
@@ -27,9 +26,7 @@ If you have retargeting turned on, and you would like to use the conversion call
 
 [Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_conversion_iife.html)
 
-To track conversions on page load, use the IIFE script.
-
-Here is a sample of what that conversion tag may look like: 
+To track conversions on page load, use the following IIFE script:
 
 ````
 <!-- BEGIN Yieldmo IIFE Conversion Script -->
