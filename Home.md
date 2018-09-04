@@ -1,6 +1,7 @@
 ## Yieldmo Javascript SDK
 
 # For Publishers
+## [Publishers](Publishers)
    * [Simple page](Simple-page)
    * [Infinite Scroll page](Infinite-Scroll-Page)
    * [Single page apps](Single-page-apps)
