@@ -22,7 +22,7 @@ If you have retargeting turned on, and you would like to use the conversion call
 |ym-kw|Keywords that a user entered while searching for a product|'mens shoes'|Optional|
 
 
-## Yieldmo IIFE:
+## Method 1: Yieldmo IIFE:
 
 [Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_conversion_iife.html)
 
