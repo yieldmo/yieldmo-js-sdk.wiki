@@ -24,8 +24,6 @@ If you have retargeting turned on, and you would like to use the conversion call
 
 ## Method 1: Yieldmo IIFE:
 
-[Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_conversion_iife.html)
-
 To track conversions on page load, use the following IIFE script:
 
 ````
@@ -80,9 +78,10 @@ The parameter being passed into the 'push' call is an array with three items:
 * The **second item** in the array is the custom advertiser ID your Account Manager will provide you with.
 * The **third item** in the array is a simple object containing a key-value pair of added metadata. You may add in price, size, color, name, e-mail address, or anything else you'd like to track along with the conversion. Yieldmo will grab this data and hold on to it for you. Please be aware that this object can ONLY be a 1-level key/value pair of data. We currently do not support nesting other arrays or objects into the object.
 
+[Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_conversion_iife.html)
+
 <a name="method-2-advertiser"></a>
 ## Method 2 - "Track" Method, On-demand
-[Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_api.html)
 
 This method is for clients who would like to track more than one event on the same page load or do not want to immediately invoke a conversion call. 
 
@@ -106,3 +105,5 @@ Just like the IIFE push method (Method 1), the parameters follow the same conven
 * **The third item** [optional] is a key-value object of metadata that will be serialized and sent along with the tracked conversion.
 
 > Please Note: The `window.___ym` object has three underscores. You will need to access this object any time you you want to interact with the Yieldmo Advertiser API.
+
+[Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_api.html)
