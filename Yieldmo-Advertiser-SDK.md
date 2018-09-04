@@ -42,9 +42,7 @@ Here is a sample of what that conversion tag may look like:
    */
   window['_ymq'].push(['lead', '9876987698769876', {
     'price': '100.00',
-    'currency': 'USD',
-    'color': 'red',
-    'size': 'large'
+    'currency': 'USD'
   }]);
      
 </script>
@@ -54,7 +52,7 @@ Here is a sample of what that conversion tag may look like:
       width="1"
       alt=""
       style="display:none"
-      src="https://tkr.yieldmo.com/t_adt/adt?ymi=1&amp;conversion_type=lead&amp;ymadvid=9876987698769876&amp;price=100.00&amp;currency=USD&amp;color=red&amp;size=large"
+      src="https://tkr.yieldmo.com/t_adt/adt?ymi=1&amp;conversion_type=lead&amp;ymadvid=9876987698769876&amp;price=100.00&amp;currency=USD&amp"
    />
 </noscript>
 <!-- END Yieldmo IIFE Conversion Script -->
@@ -74,8 +72,9 @@ The parameter being passed into the 'push' call is an array with three items:
 ## Method 2 - "Track" Method, On-demand
 [Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_api.html)
 
-This method is for clients who would like to track more than one event on the same page load or do not want to immediately invoke a conversion call. This involves the following two steps:
+This method is for clients who would like to track more than one event on the same page load or do not want to immediately invoke a conversion call. 
 
+This involves the following two steps:
 1. Include Yieldmo's advertiser SDK library by adding the following to your page: `<script src="//static.yieldmo.com/ym.adv.min.js" async="true"></script>`
 2. When your user converts or does a transaction that you'd like to track, simply call our "track" method, like so:
 
