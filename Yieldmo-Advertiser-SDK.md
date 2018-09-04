@@ -3,16 +3,14 @@ Yieldmo allows advertisers to track leads, intentions, and conversions. There ar
 * **Yieldmo Immediately-Invoked Function Expression(IIFE) Script** (Basic Solution): Fire off a conversion tracking call by simply dropping your Yieldmo IIFE JavaScript tag into the head of the page. As soon as it is parsed by the browser, it will make a conversion call to Yieldmo's tracker.
 * [Yieldmo SDK "track" method](http://gitlab.aws.in.yieldmo.com/yieldmo/js-sdk-docs#method-2-advertiser) (Advanced Solution): load the Yieldmo Advertiser SDK into your site and invoke the public tracking method at any given time. This is a great solution for single-page applications (SPA) or applying logic before tracking a conversion.
 
+## Getting the conversion tag:
+* Get in touch with our Operations team
+
 ## Yieldmo IIFE:
 
 [Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_conversion_iife.html)
 
 To track conversions on page load, use the IIFE script.
-
-> **Important**: Add this code just before the closing `</body>` tag.
-
-To get the conversion tag:
-* Get in touch with our Operations team
 
 Here is a sample of what that conversion tag may look like: 
 
@@ -54,9 +52,9 @@ Here is a sample of what that conversion tag may look like:
 <!-- END Yieldmo IIFE Conversion Script -->
 ````
 
-Parameters in the `.push` call in the code above must be changed to be custom tailored to suit your account's needs.
+Parameters in the `.push` call in the code above should be changed to suit your account's needs.
 
-In the event that JavasScript is disabled or not allowed, update the `<noscript>` part to reflect what you'd like to be passed on to us. Note that the `<noscript>` portion is not required, but is there in case you need a plain HTTP request to mark a conversion.
+In the event that JavaScript is disabled or not allowed, update the `<noscript>` part to reflect what you'd like to be passed on to us. Note that the `<noscript>` portion is not required, but is there in case you need a plain HTTP request to mark a conversion.
 
 The parameter being passed into the 'push' call is an array with three items:
 * The **first item** in the array is the **conversion_type** that Yieldmo will receive. This can read "sale", "transaction", "checkout", or anything that suits your business needs.
@@ -68,11 +66,9 @@ The parameter being passed into the 'push' call is an array with three items:
 ## Method 2 - "Track" Method, On-demand
 [Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_api.html)
 
-If you'd like to track more than one event on the same pageload using the IIFE method, we recommend using the API method (detailed below in [Method 2](#method-2-advertiser)).
+This method is for clients who would like to track more than one event on the same page load or do not want to immediately invoke a conversion call. This involves the following two steps:
 
-This solution is for clients that may not want to immediately invoke a conversion call. This involves the following two steps:
-
-1. Include Yieldmo's advertiser SDK library by adding the following to your page (it's best to add it just before your closing `</head>` tag): `<script src="//static.yieldmo.com/ym.adv.min.js" async="true"></script>`
+1. Include Yieldmo's advertiser SDK library by adding the following to your page: `<script src="//static.yieldmo.com/ym.adv.min.js" async="true"></script>`
 2. When your user converts or does a transaction that you'd like to track, simply call our "track" method, like so:
 
 ````
@@ -90,7 +86,7 @@ Just like the IIFE push method (Method 1), the parameters follow the same conven
 * **The second item** [required] is your Yieldmo Advertiser ID.
 * **The third item** [optional] is a key-value object of metadata that will be serialized and sent along with the tracked conversion.
 
-> Please Note: The `window.___ym` object has three underscores. You would need need to access this object any time you you would like to interact with the Yieldmo Advertiser API.
+> Please Note: The `window.___ym` object has three underscores. You will need to access this object any time you you want to interact with the Yieldmo Advertiser API.
 
 
 <a name="retargeting"></a>
