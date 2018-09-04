@@ -1,12 +1,27 @@
-Yieldmo allows advertisers to track leads, intentions, and conversions. There are two ways to integrate conversion tracking:
+Yieldmo allows advertisers to track leads, intentions, and conversions. In order to do so, advertisers need only their [unique advertiser id](https://github.com/yieldmo/yieldmo-js-sdk/wiki/Yieldmo-Advertiser-SDK#Getting-Your-Advertiser-Id). There are two ways to integrate conversion tracking:
 
 * **[Yieldmo Immediately-Invoked Function Expression(IIFE) Script](https://github.com/yieldmo/yieldmo-js-sdk/wiki/Yieldmo-Advertiser-SDK#yieldmo-iife)** (Basic Solution):  
    Fire off a conversion tracking call by simply dropping your Yieldmo IIFE JavaScript tag into the head of the page. As soon as it is parsed by the browser, it will make a conversion call to Yieldmo's tracker.
 * **[Yieldmo SDK "track" method](https://github.com/yieldmo/yieldmo-js-sdk/wiki/Yieldmo-Advertiser-SDK#method-2---track-method-on-demand)** (Advanced Solution):  
    Load the Yieldmo Advertiser SDK into your site and invoke the public tracking method at any given time. This is a great solution for single-page applications (SPA) or applying logic before tracking a conversion.
 
-## Getting the Conversion Tag:
+
+## Getting Your Advertiser Id:
 Get in touch with our Operations team
+
+## Using Conversion Data for Retargeting/Remarketing
+If you have retargeting turned on, and you would like to use the conversion call to mark or retarget users across the Yieldmo network, prefix all properties passed into the **third array item discussed below** with `ym-`. This will tell Yieldmo that you intend on having us retarget that user with that particular product you've sent back to us.
+
+
+| Name   |     Description     |    Example   |   Required/Optional   |
+|----------|:-------------:|:--------------:|:------------:|
+|ym-category|The product or item category.|'shoes'|Optional|
+|ym-order-id|The Order ID for the purchase.|‘5353556541’|Optional|
+|ym-item-ids|The ID of the item, which should match the product or service ID in a product feed. Can include multiple values, which should be delimited by a comma.|‘123123,125252’ or '412424'|Optional|
+|ym-order-total|The total price of all items selected, including tax and shipping.|'100'|Optional|
+|ym-currency|The currency used by the user.|'USD' or 'CAN'|Optional|
+|ym-kw|Keywords that a user entered while searching for a product|'mens shoes'|Optional|
+
 
 ## Yieldmo IIFE:
 
@@ -94,18 +109,3 @@ Just like the IIFE push method (Method 1), the parameters follow the same conven
 * **The third item** [optional] is a key-value object of metadata that will be serialized and sent along with the tracked conversion.
 
 > Please Note: The `window.___ym` object has three underscores. You will need to access this object any time you you want to interact with the Yieldmo Advertiser API.
-
-
-<a name="retargeting"></a>
-#### Using Conversion Data for Retargeting/Remarketing
-If you would like to use the conversion call to mark/retarget users across the Yieldmo network, prefix all properties passed into the **third array item discussed above** with `ym-`. This will tell Yieldmo that you intend on having us retarget that user with that particular product you've sent back to us.
-
-
-| Name   |     Description     |    Example   |   Required/Optional   |
-|----------|:-------------:|:--------------:|:------------:|
-|ym-category|The product or item category.|'shoes'|Optional|
-|ym-order-id|The Order ID for the purchase.|‘5353556541’|Optional|
-|ym-item-ids|The ID of the item, which should match the product or service ID in a product feed. Can include multiple values, which should be delimited by a comma.|‘123123,125252’ or '412424'|Optional|
-|ym-order-total|The total price of all items selected, including tax and shipping.|'100'|Optional|
-|ym-currency|The currency used by the user.|'USD' or 'CAN'|Optional|
-|ym-kw|Keywords that a user entered while searching for a product|'mens shoes'|Optional|
