@@ -5,8 +5,8 @@ Yieldmo allows advertisers to track leads, intentions, and conversions. There ar
 * **[Yieldmo SDK "track" method](https://github.com/yieldmo/yieldmo-js-sdk/wiki/Yieldmo-Advertiser-SDK#method-2---track-method-on-demand)** (Advanced Solution):  
    Load the Yieldmo Advertiser SDK into your site and invoke the public tracking method at any given time. This is a great solution for single-page applications (SPA) or applying logic before tracking a conversion.
 
-## Getting the conversion tag:
-* Get in touch with our Operations team
+## Getting the Conversion Tag:
+Get in touch with our Operations team
 
 ## Yieldmo IIFE:
 
