@@ -49,7 +49,13 @@ Here is a sample of what that conversion tag may look like:
      
 </script>
 <noscript>
-  <img height="1" width="1" alt="" style="display:none" src="https://tkr.yieldmo.com/t_adt/adt?ymi=1&amp;conversion_type=lead&amp;ymadvid=9876987698769876&amp;price=100.00&amp;currency=USD&amp;color=red&amp;size=large" />
+  <img
+      height="1"
+      width="1"
+      alt=""
+      style="display:none"
+      src="https://tkr.yieldmo.com/t_adt/adt?ymi=1&amp;conversion_type=lead&amp;ymadvid=9876987698769876&amp;price=100.00&amp;currency=USD&amp;color=red&amp;size=large"
+   />
 </noscript>
 <!-- END Yieldmo IIFE Conversion Script -->
 ````
