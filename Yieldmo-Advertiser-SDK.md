@@ -1,7 +1,9 @@
 Yieldmo allows advertisers to track leads, intentions, and conversions. There are two ways to integrate conversion tracking:
 
-* **Yieldmo Immediately-Invoked Function Expression(IIFE) Script** (Basic Solution): Fire off a conversion tracking call by simply dropping your Yieldmo IIFE JavaScript tag into the head of the page. As soon as it is parsed by the browser, it will make a conversion call to Yieldmo's tracker.
-* [Yieldmo SDK "track" method](http://gitlab.aws.in.yieldmo.com/yieldmo/js-sdk-docs#method-2-advertiser) (Advanced Solution): load the Yieldmo Advertiser SDK into your site and invoke the public tracking method at any given time. This is a great solution for single-page applications (SPA) or applying logic before tracking a conversion.
+* **Yieldmo Immediately-Invoked Function Expression(IIFE) Script** (Basic Solution):  
+   Fire off a conversion tracking call by simply dropping your Yieldmo IIFE JavaScript tag into the head of the page. As soon as it is parsed by the browser, it will make a conversion call to Yieldmo's tracker.
+* [Yieldmo SDK "track" method](http://gitlab.aws.in.yieldmo.com/yieldmo/js-sdk-docs#method-2-advertiser) (Advanced Solution):  
+   Load the Yieldmo Advertiser SDK into your site and invoke the public tracking method at any given time. This is a great solution for single-page applications (SPA) or applying logic before tracking a conversion.
 
 ## Getting the conversion tag:
 * Get in touch with our Operations team
