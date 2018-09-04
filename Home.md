@@ -14,4 +14,4 @@
 
 ### Supported Ad Formats
 
-* Please visit our [Adbuilder](https://formats.yieldmo.com/) to see our formats with demo. Yieldmo ads support any MRAID 3.0 compliant SDK.
+* Please visit our [Adbuilder](https://formats.yieldmo.com/) to see our formats with demo. Yieldmo ads support any MRAID 2.0 compliant SDK.
