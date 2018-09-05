@@ -1,4 +1,4 @@
-# Yieldmo Javascript SDK
+# Yieldmo SDK
 ## [Publishers](Publishers)
    * [Simple page](Simple-page)
    * [Infinite Scroll page](Infinite-Scroll-Page)
