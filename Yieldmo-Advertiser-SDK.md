@@ -1,4 +1,4 @@
-Yieldmo allows advertisers to track leads, intentions, and conversions. In order to do so, advertisers need their unique advertiser id.
+Yieldmo allows advertisers to track leads, intentions, and conversions. In order to do so, advertisers need their [unique advertiser id](https://github.com/yieldmo/yieldmo-js-sdk/wiki/Yieldmo-Advertiser-SDK#getting-your-advertiser-id).
 
 Conversion calls can optionally send information with their calls. If advertisers would like to use conversion calls to mark or retarget Yieldmo users, refer to **[Using Conversion Data for Retargeting/Remarketing](https://github.com/yieldmo/yieldmo-js-sdk/wiki/Yieldmo-Advertiser-SDK#using-conversion-data-for-retargeting/remarketing)**.
 
