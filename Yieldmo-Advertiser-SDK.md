@@ -1,5 +1,7 @@
 Yieldmo allows advertisers to track leads, intentions, and conversions. In order to do so, advertisers need their unique advertiser id.
 
+Conversion calls can optionally send information with their calls. If advertisers would like to use conversion calls to mark or retarget Yieldmo users, refer to **[Using Conversion Data for Retargeting/Remarketing](https://github.com/yieldmo/yieldmo-js-sdk/wiki/Yieldmo-Advertiser-SDK#using-conversion-data-for-retargeting/remarketing)**.
+
 There are two ways to integrate conversion tracking:
 * **[Yieldmo Immediately-Invoked Function Expression(IIFE) Script](https://github.com/yieldmo/yieldmo-js-sdk/wiki/Yieldmo-Advertiser-SDK#yieldmo-iife)** (Basic Solution):  
    Fire off a conversion tracking call by simply dropping your Yieldmo IIFE JavaScript tag into the head of the page. As soon as it is parsed by the browser, it will make a conversion call to Yieldmo's tracker.
