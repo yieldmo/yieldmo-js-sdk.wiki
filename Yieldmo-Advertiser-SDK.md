@@ -10,7 +10,7 @@ There are two ways to integrate conversion tracking:
 
 
 ## Getting Your Advertiser Id:
-If you do not currently have access to your advertiser id, please contact out Operations team for more information.
+If you do not currently have access to your advertiser id, please contact our Operations team for more information.
 
 ## Using Conversion Data for Retargeting/Remarketing
 If you have retargeting turned on, and you would like to use the conversion call to mark or retarget users across the Yieldmo network, prefix all properties passed into the **third array item discussed below** with `ym-`. This will tell Yieldmo that you intend on having us retarget that user with that particular product you've sent back to us.
