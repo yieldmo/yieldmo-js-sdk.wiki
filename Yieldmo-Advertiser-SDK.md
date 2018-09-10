@@ -26,7 +26,7 @@ If you have retargeting turned on, and you would like to use the conversion call
 
 
 
-## Method 1: Yieldmo IIFE:
+## Method 1: Yieldmo IIFE
 
 To track conversions on page load, use the following IIFE script:
 
@@ -85,7 +85,7 @@ The parameter being passed into the 'push' call is an array with three items:
 [Example Page. Please ensure you emulate a mobile device](http://test.yieldmo.com/example_pages/advertiser/adv_conversion_iife.html)
 
 <a name="method-2-advertiser"></a>
-## Method 2 - "Track" Method, On-demand
+## Method 2: "Track" Method, On-demand
 
 This method is for clients who would like to track more than one event on the same page load or do not want to immediately invoke a conversion call. 
 
