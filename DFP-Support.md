@@ -2,7 +2,7 @@
 
 Yieldmo ad units will be served inside a DFP iFrame. They will work on both iOS and Android through the native DFP mobile SDK.
 
-In order to allow full functionality of Yieldmo's interactive formats, **please ensure that SafeFrame is turned OFF and adhesion units are not being used**.
+In order to allow full functionality of Yieldmo's interactive formats, **please ensure that SafeFrame is turned OFF and adhesion units are not being used. Note: if you're serving DFP in AMP, you should turn ON SafeFrames**.
 
 SafeFrame mode is currently not supported by Yieldmo, as our SDK needs full access to the parent publisher page.  
 
