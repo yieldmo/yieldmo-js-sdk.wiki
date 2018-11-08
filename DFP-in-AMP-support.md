@@ -41,7 +41,7 @@ For more information on how AMP supports DFP ads, see the AMP documentation page
 ------------------------------------
 ### How to get the Ad Unit ID for Yieldmo DFP ads: 
 
-
+**Note: when serving DFP in AMP, you should enable SafeFrames to allow full functionality of Yieldmo's interactive formats.**
 1. First set up one of our placements in DFP. See documentation [here](https://github.com/yieldmo/yieldmo-js-sdk/wiki/DFP-support).  Paste our regular Yieldmo code-on-page tags in the Creative window under **‘Settings’ > ‘Codesnippet.’**
 
  [[img/creative.png]]
