@@ -11,6 +11,7 @@
 
 ## [Advertisers](Advertisers)
    * [Yieldmo Advertiser SDK](Yieldmo-Advertiser-SDK)
+   * [Using Yieldmo QA app](Using-Yieldmo-QA-app)
 
 ### Supported Ad Formats
 
