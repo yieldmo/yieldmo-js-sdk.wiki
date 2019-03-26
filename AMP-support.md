@@ -6,7 +6,7 @@ To display Yieldmo ads on your website, just like [using a tag on a regular page
 
 ```html
 <div class="ad-container">
-            <amp-ad width=300 height=200
+            <amp-ad width="300" height="200"
                 type="yieldmo"
                 data-ymid="Your placement ID here">
             </amp-ad>
